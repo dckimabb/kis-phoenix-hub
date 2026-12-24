@@ -6,9 +6,9 @@ window.KIS_MEDIA = {
     "events": "2026-12-01 09:57 UTC",
     "community": "2026-12-01 09:57 UTC",
     "kisNews": "2026-12-01 09:57 UTC",
-    "instagram:kispride": "2026-11-07 12:39 UTC",
-    "instagram:kis_athletics": "2026-11-07 12:39 UTC",
-    "instagram:kisstuco": "2026-11-07 12:39 UTC"
+    "instagram:kispride": "2026-12-24 13:24 UTC",
+    "instagram:kis_athletics": "2026-12-24 13:24 UTC",
+    "instagram:kisstuco": "2026-12-24 13:24 UTC"
   },
   "sourceErrors": {
     "events": "curl failed (22) for https://www.kis.or.kr/academics/high-school",
@@ -21,46 +21,46 @@ window.KIS_MEDIA = {
       "followers": null,
       "posts": [
         {
-          "code": "DfY0d94k7Nx",
-          "img": "assets/insta/kispride_DfY0d94k7Nx.jpg",
-          "video": false,
-          "caption": "This week fourth graders enjoyed an overnight at an outdoor cente",
-          "published": "2026-11-05"
+          "code": "DhUMAv6Afsu",
+          "img": "assets/insta/kispride_DhUMAv6Afsu.jpg",
+          "video": true,
+          "caption": "Holiday spirit from our high school carolers! We hope everyone is",
+          "published": "2026-12-23"
         },
         {
-          "code": "DfTE3Bcj_dT",
-          "img": "assets/insta/kispride_DfTE3Bcj_dT.jpg",
+          "code": "DhMpeb_BM1R",
+          "img": "assets/insta/kispride_DhMpeb_BM1R.jpg",
           "video": false,
-          "caption": "Sixth graders explored Amsa-dong Prehistoric Site, a Neolithic se",
-          "published": "2026-11-03"
+          "caption": "KIS celebrates early college acceptances! We are proud to support",
+          "published": "2026-12-20"
         },
         {
-          "code": "DfRRYSsD_6L",
-          "img": "assets/insta/kispride_DfRRYSsD_6L.jpg",
+          "code": "DhFAnqZBA8w",
+          "img": "assets/insta/kispride_DhFAnqZBA8w.jpg",
           "video": false,
-          "caption": "Elementary designers programmed robots to follow set paths, testi",
-          "published": "2026-11-02"
+          "caption": "Jolly vibes before winter break! Our elementary and middle school",
+          "published": "2026-12-17"
         },
         {
-          "code": "DfODm0oD4uW",
-          "img": "assets/insta/kispride_DfODm0oD4uW.jpg",
+          "code": "DhE_4DMBPrt",
+          "img": "assets/insta/kispride_DhE_4DMBPrt.jpg",
           "video": false,
-          "caption": "The fall sports season wrapped with a celebration of our senior a",
-          "published": "2026-11-01"
+          "caption": "A most wonderful time of the year for concerts! Enjoying all the ",
+          "published": "2026-12-17"
         },
         {
-          "code": "DfEQPH5H0ch",
-          "img": "assets/insta/kispride_DfEQPH5H0ch.jpg",
+          "code": "DhCn9F9PkN8",
+          "img": "assets/insta/kispride_DhCn9F9PkN8.jpg",
           "video": false,
-          "caption": "Yesterday the middle school had their first social this school ye",
-          "published": "2026-10-28"
+          "caption": "Feeling festive! Rocking a talent show, wowed by a magician, and ",
+          "published": "2026-12-16"
         },
         {
-          "code": "DfBtNWNEyKQ",
-          "img": "assets/insta/kispride_DfBtNWNEyKQ.jpg",
-          "video": false,
-          "caption": "Happy Falloween! Our elementary school hosted a fun fall celebrat",
-          "published": "2026-10-27"
+          "code": "Dg_d8LqtVTT",
+          "img": "assets/insta/kispride_Dg_d8LqtVTT.jpg",
+          "video": true,
+          "caption": "Winter break plans? We’ve got a few! You?",
+          "published": "2026-12-15"
         }
       ]
     },
@@ -68,46 +68,46 @@ window.KIS_MEDIA = {
       "followers": null,
       "posts": [
         {
-          "code": "DfTyojeR2LX",
-          "img": "assets/insta/kis_athletics_DfTyojeR2LX.jpg",
+          "code": "DhDJS3IuJvf",
+          "img": "assets/insta/kis_athletics_DhDJS3IuJvf.jpg",
           "video": true,
-          "caption": "Varsity Golf Mix.Mp4 KAIAC Combined Champions. V.C Leenah K.\".",
-          "published": "2026-11-03"
+          "caption": "Varsity Swim.MP4 Great 1st half of the season, continue to push. ",
+          "published": "2026-12-17"
         },
         {
-          "code": "DfTbQZjycWX",
-          "img": "assets/insta/kis_athletics_DfTbQZjycWX.jpg",
+          "code": "Dg7PW8wko-z",
+          "img": "assets/insta/kis_athletics_Dg7PW8wko-z.jpg",
           "video": false,
-          "caption": "GET YOUR JACKETS THIS WEEK ATHLETES (only for those of you who ha",
-          "published": "2026-11-03"
+          "caption": "YISS GAME SCORES! The team is done for the semester, ONTO THE NEX",
+          "published": "2026-12-14"
         },
         {
-          "code": "DfOpLorOaAk",
-          "img": "assets/insta/kis_athletics_DfOpLorOaAk.jpg",
-          "video": true,
-          "caption": "Varsity Tennis Mix.mp4 Tennis KAIAC : Boys 4th & Girls 2nd See yo",
-          "published": "2026-11-01"
-        },
-        {
-          "code": "DfMpbTHykRI",
-          "img": "assets/insta/kis_athletics_DfMpbTHykRI.jpg",
+          "code": "Dg7PPdrEinC",
+          "img": "assets/insta/kis_athletics_Dg7PPdrEinC.jpg",
           "video": false,
-          "caption": "TRYOUTS START THIS TUESDAY GOOD LUCK TO EVERYONE 🔥🔥 D.S emma s\"",
-          "published": "2026-11-01"
+          "caption": "CI GAME SCORE",
+          "published": "2026-12-14"
         },
         {
-          "code": "DfDysJKyA4M",
-          "img": "assets/insta/kis_athletics_DfDysJKyA4M.jpg",
-          "video": true,
-          "caption": "Our volleyball teams are KAIAC ready. SUPERCUP @SFS | Oct 30-31 V",
-          "published": "2026-10-28"
-        },
-        {
-          "code": "DfBk6ghEjtu",
-          "img": "assets/insta/kis_athletics_DfBk6ghEjtu.jpg",
+          "code": "Dg02lCvyzwy",
+          "img": "assets/insta/kis_athletics_Dg02lCvyzwy.jpg",
           "video": false,
-          "caption": "TENNIS BLOWS IT OUT OF THE PARK WITH A 5 TO 0 KILL D.S. Tony Y, L",
-          "published": "2026-10-27"
+          "caption": "GAMEDAY TODAY COME CHEER AT YISS!!!",
+          "published": "2026-12-11"
+        },
+        {
+          "code": "DgyiTE5Esii",
+          "img": "assets/insta/kis_athletics_DgyiTE5Esii.jpg",
+          "video": false,
+          "caption": "Our swim team fought hard on Wednesday, while they unfortunately ",
+          "published": "2026-12-10"
+        },
+        {
+          "code": "DgyajccSfdw",
+          "img": "assets/insta/kis_athletics_DgyajccSfdw.jpg",
+          "video": false,
+          "caption": "GAMEDAY TODAY AGAINST CI COME SUPPORT US AT 3:45 D.S. Emma S",
+          "published": "2026-12-10"
         }
       ]
     },
@@ -115,46 +115,46 @@ window.KIS_MEDIA = {
       "followers": null,
       "posts": [
         {
-          "code": "DfS8cLnT4jY",
-          "img": "assets/insta/kisstuco_DfS8cLnT4jY.jpg",
-          "video": false,
-          "caption": "MAKE SURE TO BUY PEPEROGRAMS THIS WEEK FOR YOUR FRIENDS, TEACHERS",
-          "published": "2026-11-03"
-        },
-        {
-          "code": "De8u3KPhDfg",
-          "img": "assets/insta/kisstuco_De8u3KPhDfg.jpg",
+          "code": "DhDVUYLCUQN",
+          "img": "assets/insta/kisstuco_DhDVUYLCUQN.jpg",
           "video": true,
-          "caption": "Dress up for Halloween Dress Up day on this Wednesday, October 28",
-          "published": "2026-10-26"
+          "caption": "Your KIS Semester 1 Wrapped has arrived. ✅ WATCH👀 to relive your ",
+          "published": "2026-12-17"
         },
         {
-          "code": "De6t488Byaj",
-          "img": "assets/insta/kisstuco_De6t488Byaj.jpg",
+          "code": "DhAqMa7tpk_",
+          "img": "assets/insta/kisstuco_DhAqMa7tpk_.jpg",
           "video": false,
-          "caption": "GET READY FOR HALLOWEEN DRESS UP DAY!! ON OCTOBER 28TH WEDNESDAY ",
-          "published": "2026-10-25"
+          "caption": "TOMORROW IN THE PAC AT 12!! Get ready for some exciting events an",
+          "published": "2026-12-16"
         },
         {
-          "code": "Dey8trEhrYY",
-          "img": "assets/insta/kisstuco_Dey8trEhrYY.jpg",
+          "code": "DgXmHzMiE9C",
+          "img": "assets/insta/kisstuco_DgXmHzMiE9C.jpg",
           "video": false,
-          "caption": "WHO IS READY FOR OREO ROULETTE? 🍪🎯\n\nFrom disgusting soy sauce to ",
-          "published": "2026-10-22"
+          "caption": "Another popcorn event coming up this Friday.. but this time, IT’S",
+          "published": "2026-11-30"
         },
         {
-          "code": "DeoOKnMgYr2",
-          "img": "assets/insta/kisstuco_DeoOKnMgYr2.jpg",
+          "code": "Df2FUEUBBG0",
+          "img": "assets/insta/kisstuco_Df2FUEUBBG0.jpg",
           "video": false,
-          "caption": "IT’S TIME FOR SPIRIT WEEK❗️😙 Here is a quick sneak peek of what s",
-          "published": "2026-10-18"
+          "caption": "WHO IS READY FOR ANOTHER PEP RALLY? NOVEMBER 24TH (TUESDAY) DURIN",
+          "published": "2026-11-17"
         },
         {
-          "code": "DeOlOzKBCnx",
-          "img": "assets/insta/kisstuco_DeOlOzKBCnx.jpg",
+          "code": "DfovzXhinN_",
+          "img": "assets/insta/kisstuco_DfovzXhinN_.jpg",
           "video": false,
-          "caption": "HOMECOMING 2026‼️‼️EARLY BIRD TICKETS ARE ₩30,000 MAKE SURE YOU G",
-          "published": "2026-10-08"
+          "caption": "LAST PHOENIX STANDINGS SIGN UP ENDS ON FRIDAY NOVEMBER 13TH. SIGN",
+          "published": "2026-11-12"
+        },
+        {
+          "code": "DfovjwWix2b",
+          "img": "assets/insta/kisstuco_DfovjwWix2b.jpg",
+          "video": false,
+          "caption": "Attention audience! 📢 People watching the Patio on Fire are welco",
+          "published": "2026-11-12"
         }
       ]
     }
